@@ -5,18 +5,18 @@
 <h1 align="center">Mikoshi</h1>
 
 <p align="center">
-  <b>A keyboard-first password manager for Windows that works directly with KeePass files.</b><br>
-  Your <code>.kdbx</code> database, shared with KeePassXC, KeePass 2 and KeePassDX, in a quiet interface you can drive without the mouse.
+  <b>An offline, keyboard-first password manager for Windows.</b><br>
+  Open your KeePass <code>.kdbx</code> file directly. Search, fill a login or save a new password without leaving the app you're in.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ElmTran/mikoshi/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/ElmTran/mikoshi?include_prereleases&label=release"></a>
+  <a href="https://github.com/ElmTran/mikoshi/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ElmTran/mikoshi"></a>
   <img alt="Platform: Windows 10 / 11" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-informational">
   <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
 <p align="center">
-  English · <a href="README.zh-CN.md">简体中文</a>
+  <strong><a href="https://github.com/ElmTran/mikoshi/releases/latest">Download public beta for Windows x64</a></strong> · <a href="#download-and-install">Installation</a> · <a href="https://github.com/ElmTran/mikoshi/issues/new/choose">Send feedback</a> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 ![Mikoshi main window](docs/screenshots/main-light-en.webp)
@@ -55,11 +55,11 @@
 
 ## Download and install
 
-Mikoshi is in **beta** (0.9.x pre-releases). It is already in daily use, but please keep a backup of your database.
+**Public beta for Windows 10 and 11 (x64).** Back up your database and any key file separately before trying Mikoshi. Start with a copy: saving a KDBX 3.1 or 4.0 database converts it to 4.1 after confirmation. Check that your other KeePass clients support 4.1 first.
 
-1. Download `Mikoshi_x.y.z_x64-setup.exe` from [Releases](https://github.com/ElmTran/mikoshi/releases) and run it.
-2. It installs for the current user only, into `%LOCALAPPDATA%\Programs\Mikoshi`, and needs no administrator rights. You can choose a different folder in the installer.
-3. The installer is not code-signed, so Windows SmartScreen will warn about an "unrecognized app" the first time. Click **More info** → **Run anyway**. You only need to do this once.
+1. Download `Mikoshi_x.y.z_x64-setup.exe` from the [latest release](https://github.com/ElmTran/mikoshi/releases/latest).
+2. The installer is unsigned, so Windows SmartScreen may show a warning. Before running it, use `Get-FileHash .\Mikoshi_x.y.z_x64-setup.exe -Algorithm SHA256` in PowerShell with the actual filename. If the hash differs from the release notes, do not run it.
+3. Run the installer. It installs for the current user only, into `%LOCALAPPDATA%\Programs\Mikoshi`, and needs no administrator rights. You can choose a different folder in the installer.
 4. Mikoshi uses Microsoft WebView2, which comes with Windows 11 and up-to-date Windows 10. If it is missing, the installer downloads it from Microsoft. That is the only network access, and it happens during setup only. Mikoshi itself never goes online.
 
 To uninstall, go to Windows Settings → Apps → Mikoshi → Uninstall. Settings are kept in `%APPDATA%\com.elmtran.mikoshi\`; delete that folder if you want to remove them too. It contains no passwords.
@@ -152,7 +152,7 @@ Planned for after 1.0:
 
 Not available today: browser extension, SSH agent, password breach checks, import and export, KeeShare, Windows Hello unlock, YubiKey, and macOS or Linux versions.
 
-Ideas and bug reports are welcome in [Issues](https://github.com/ElmTran/mikoshi/issues).
+[Report a bug or suggest a feature](https://github.com/ElmTran/mikoshi/issues/new/choose) in English or Chinese. Issues are public. Use fictional examples and never post a database, key file, password, one-time code or screenshot containing personal information.
 
 ## Building from source
 

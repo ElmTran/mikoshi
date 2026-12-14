@@ -1,0 +1,37 @@
+name: Bug report / 问题反馈
+description: Tell us how to reproduce a problem in Mikoshi. / 告诉我们怎样重现问题。
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Use made-up examples. Never share a database, key file, password, one-time code or screenshot with personal data.
+
+        **这里的内容会公开。** 请用虚构数据举例，不要上传密码库、密钥文件、密码、验证码或含个人信息的截图。
+  - type: input
+    id: version
+    attributes:
+      label: Mikoshi version / Mikoshi 版本
+      placeholder: '0.10.0'
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows 版本
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: If relevant, include the browser, KeePass client or KDBX version. / 如有关系，请注明浏览器、KeePass 客户端或 KDBX 版本。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results / 预期和实际结果
+    validations:
+      required: true

@@ -5,18 +5,18 @@
 <h1 align="center">Mikoshi</h1>
 
 <p align="center">
-  <b>Windows 上以快捷键为中心的密码管理器，直接读写 KeePass 密码库。</b><br>
-  还是你原来的 <code>.kdbx</code> 文件，和 KeePassXC、KeePass 2、KeePassDX 一起用；界面安静，不碰鼠标也能用。
+  <b>一款用快捷键就能操作的 Windows 离线密码管理器。</b><br>
+  直接打开你的 KeePass <code>.kdbx</code> 密码库。不用切换窗口，就能搜索、填写登录信息或保存新密码。
 </p>
 
 <p align="center">
-  <a href="https://github.com/ElmTran/mikoshi/releases"><img alt="最新版本" src="https://img.shields.io/github/v/release/ElmTran/mikoshi?include_prereleases&label=release"></a>
+  <a href="https://github.com/ElmTran/mikoshi/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/ElmTran/mikoshi"></a>
   <img alt="平台：Windows 10 / 11" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-informational">
   <a href="#许可证"><img alt="许可证：MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · 简体中文
+  <strong><a href="https://github.com/ElmTran/mikoshi/releases/latest">下载 Windows x64 公测版</a></strong> · <a href="#下载安装">安装说明</a> · <a href="https://github.com/ElmTran/mikoshi/issues/new/choose">反馈问题或建议</a> · <a href="README.md">English</a>
 </p>
 
 ![Mikoshi 主窗口](docs/screenshots/main-light-zh.webp)
@@ -55,11 +55,11 @@
 
 ## 下载安装
 
-Mikoshi 现在是**测试版**（0.9.x 预发布）。作者自己已经天天在用，但请给你的密码库留好备份。
+**公测版适用于 Windows 10 和 11（x64）。** 试用前请分别备份密码库和密钥文件，建议先用副本体验。首次保存 KDBX 3.1 或 4.0 密码库时，经你确认后会升级到 4.1，请先确认其他设备上的客户端也能打开 4.1。
 
-1. 到 [Releases](https://github.com/ElmTran/mikoshi/releases) 下载 `Mikoshi_x.y.z_x64-setup.exe`，运行它
-2. 默认只给当前用户安装，装在 `%LOCALAPPDATA%\Programs\Mikoshi`，不需要管理员权限；安装向导里可以换目录
-3. 安装包没有代码签名，第一次运行时 Windows SmartScreen 会提示"无法识别的应用"：点"更多信息"→"仍要运行"，以后不会再提示
+1. 到[最新版本页面](https://github.com/ElmTran/mikoshi/releases/latest)下载 `Mikoshi_x.y.z_x64-setup.exe`
+2. 安装包没有代码签名，Windows SmartScreen 可能会提示警告。在下载目录打开 PowerShell，用 `Get-FileHash .\Mikoshi_x.y.z_x64-setup.exe -Algorithm SHA256` 校验文件（请换成实际文件名）。如果结果与发布说明中的 SHA-256 不一致，请勿运行
+3. 运行安装包。默认只给当前用户安装，装在 `%LOCALAPPDATA%\Programs\Mikoshi`，不需要管理员权限；安装向导里可以换目录
 4. Mikoshi 的界面用的是微软的 WebView2。Windows 11 和更新过的 Windows 10 都已经有了；没有的话，安装包会从微软下载安装。这是唯一一次联网，只在安装时发生，Mikoshi 本身从不联网
 
 卸载：Windows 设置 → 应用 → Mikoshi → 卸载。设置文件在 `%APPDATA%\com.elmtran.mikoshi\`，要彻底清掉可以手动删除；里面不含任何密码。
@@ -152,7 +152,7 @@ Mikoshi 现在是**测试版**（0.9.x 预发布）。作者自己已经天天�
 
 目前没有的：浏览器扩展、SSH Agent、密码泄露检查、导入导出、KeeShare、Windows Hello 解锁、YubiKey，以及 macOS 和 Linux 版本。
 
-想法和问题欢迎提到 [Issues](https://github.com/ElmTran/mikoshi/issues)。
+欢迎用中文或英文[反馈问题或提出建议](https://github.com/ElmTran/mikoshi/issues/new/choose)。内容会公开，请用虚构数据举例，不要上传密码库、密钥文件、密码、验证码或含个人信息的截图。
 
 ## 从源码构建
 

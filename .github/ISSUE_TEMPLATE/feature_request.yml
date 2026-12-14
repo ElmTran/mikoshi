@@ -1,0 +1,21 @@
+name: Feature request / 功能建议
+description: Suggest a change to your workflow. / 说说你希望改进的使用体验。
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Use fictional examples. Do not attach databases, key files or personal information.
+
+        **这里的内容会公开。** 请用虚构数据举例，不要上传密码库、密钥文件或个人信息。
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do? / 你想完成什么操作？
+      description: Where does the current workflow get in your way? / 现在的操作哪里不方便？
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Suggested change / 希望怎样改进
